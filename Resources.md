@@ -1,5 +1,3 @@
-# Resources
-
 Expand for project-related examples:
 
 <details><summary>Using VS Code</summary>
