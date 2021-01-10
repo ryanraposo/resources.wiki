@@ -1,4 +1,4 @@
-(Example based on [CodeUI](github.com/ryanraposo/codeui)):
+# Resources
 
 Expand for project-related examples:
 
